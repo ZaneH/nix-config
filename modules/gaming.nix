@@ -12,6 +12,9 @@
 
   programs.steam.enable = true;
   programs.steam.gamescopeSession.enable = true;
+  # Remote Play
+  programs.steam.remotePlay.openFirewall = true;
+  services.xserver.enableTCP = true;
 
   services.xserver.videoDrivers = [ "amdgpu" ];
   programs.gamemode.enable = true;
