@@ -18,6 +18,7 @@
     modules.sops
     modules.networkDrives
     modules.printers
+    modules.printing3d
     modules.tailscale
     modules.math
     home-manager.nixosModules.home-manager

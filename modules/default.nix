@@ -23,6 +23,7 @@
   vtune = ./vtune.nix;
   gpuScreenRecorder = ./gpu-screen-recorder.nix;
   printers = ./printers.nix;
+  printing3d = ./3d-printing.nix;
   ollama = ./ollama.nix;
   tailscale = ./tailscale.nix;
   aiTools = ./ai-tools.nix;

@@ -25,6 +25,7 @@
     modules.backup
     modules.gpuScreenRecorder
     modules.printers
+    modules.printing3d
     modules.openVpn
     modules.amdProfiling
     modules.calibreWeb
