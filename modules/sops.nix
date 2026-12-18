@@ -45,6 +45,18 @@
         path = "/home/${username}/.ssh/id_rsa_work.pub";
         mode = "0600";
       };
+      "github_commit_signing" = {
+        sopsFile = ./../secrets/ssh.yaml;
+        uid = 1000;
+        path = "/home/${username}/.ssh/github_signing";
+        mode = "0600";
+      };
+      "github_commit_signing_pub" = {
+        sopsFile = ./../secrets/ssh.yaml;
+        uid = 1000;
+        path = "/home/${username}/.ssh/github_signing.pub";
+        mode = "0600";
+      };
       # SSH configuration
       "config" = {
         sopsFile = ./../secrets/ssh.yaml;

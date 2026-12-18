@@ -1,4 +1,5 @@
 {
+  config,
   pkgs,
   lib,
   ...
@@ -56,7 +57,12 @@
 
   programs.git = {
     enable = true;
-    settings.init.defaultBranch = "main";
+    settings = {
+      init.defaultBranch = "main";
+      gpg.format = "ssh";
+      user.signingkey = "${config.home.homeDirectory}/.ssh/github_signing.pub";
+      commit.gpgsign = true;
+    };
     lfs.enable = true;
     ignores = [
       ".envrc"
